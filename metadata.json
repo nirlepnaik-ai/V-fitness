@@ -1,0 +1,6 @@
+{
+  "name": "V Fitness Sayan",
+  "description": "Transform your body at V Fitness, Sayan's #1 rated gym at Krishna Square near SBI Bank. 5.0-star rated from 601+ Google reviews with morning and evening batches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
